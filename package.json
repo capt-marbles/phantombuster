@@ -1,0 +1,36 @@
+{
+  "name": "phantombuster",
+  "version": "1.0.0",
+  "description": "Control PhantomBuster automation agents via API. List agents, launch automations, get output/results, check status, and abort running agents.",
+  "main": "pb.py",
+  "keywords": [
+    "phantombuster",
+    "automation",
+    "linkedin",
+    "twitter",
+    "scraping",
+    "lead-generation",
+    "prospecting",
+    "openclaw",
+    "clawdbot",
+    "skill"
+  ],
+  "author": "captmarbles",
+  "license": "MIT",
+  "clawdhub": {
+    "skill": {
+      "name": "phantombuster",
+      "version": "1.0.0",
+      "description": "Control PhantomBuster automation agents via API",
+      "category": "automation",
+      "tags": ["phantombuster", "automation", "scraping", "lead-generation"],
+      "requirements": {
+        "env": ["PHANTOMBUSTER_API_KEY"]
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/capt-marbles/phantombuster"
+  }
+}
