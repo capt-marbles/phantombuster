@@ -32,7 +32,7 @@ echo "PHANTOMBUSTER_API_KEY=your-api-key" >> ~/.env
 clawdhub install phantombuster
 
 # Via GitHub
-git clone https://github.com/capt-marbles/phantombuster ~/.clawdbot/skills/phantombuster
+git clone https://github.com/capt-marbles/phantombuster ~/.openclaw/skills/phantombuster
 ```
 
 ### 4. Usage
