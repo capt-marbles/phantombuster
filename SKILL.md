@@ -1,7 +1,7 @@
 ---
 name: phantombuster
 description: Control PhantomBuster automation agents via API. List agents, launch automations, get output/results, check status, and abort running agents. Use when the user needs to run LinkedIn scraping, Twitter automation, lead generation phantoms, or any PhantomBuster workflow.
-version: 1.0.0
+version: 1.0.1
 author: captmarbles
 ---
 
